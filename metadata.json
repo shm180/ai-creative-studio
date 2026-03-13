@@ -1,0 +1,8 @@
+{
+  "name": "AI Creative Studio",
+  "description": "A comprehensive suite for AI-powered blog image generation, pro image creation with custom aspect ratios, video animation using Veo, and intelligent image analysis and editing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
